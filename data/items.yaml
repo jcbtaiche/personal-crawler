@@ -3,6 +3,14 @@
 # status: published (shown on the site) | inbox (held for review)
 # Essays are added by hand; the crawler never writes kind: essay.
 
+- id: "dealroom-2026-fuse-energy-alumni-raise-2-1m-for-e-waste-bloomberg-termin"
+  kind: "press"
+  title: "Fuse Energy alumni raise $2.1M for e-waste 'Bloomberg terminal"
+  url: "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOTR1SjJFOGI0bzhtQU1Pb2ZhdVZsWXZWdFd1WXpOcUg5SHVUQzFtYlN5YTh4SUlqdDYxcklZQXUxNHZlM21aQ2V2NEFzSGtva0ZNdDRYMWRwbV9FVHRqUm5XYlZIS2hjdEl4bmZSeEJKN1c5NGprNDI4WGM0cy1obE04bjdGSnNYT255SUI4MlVXd05iTEx0NnVn?oc=5"
+  source: "Dealroom"
+  date: "2026-12-15"
+  status: "inbox"
+  mentions: []
 - id: "techradar-2026-fuse-energy-reveals-uks-first-plug-in-solar-and-battery-s"
   kind: "press"
   title: "Fuse Energy reveals UK's first plug-in solar and battery system combo for £181-a-year savings — but you can't buy it yet"
