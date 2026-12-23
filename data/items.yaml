@@ -3,6 +3,15 @@
 # status: published (shown on the site) | inbox (held for review)
 # Essays are added by hand; the crawler never writes kind: essay.
 
+- id: "ted-talks-2020-jc-btaiche-how-to-liberate-yourself-from-the-bed-of-procr"
+  kind: "press"
+  title: "JC Btaiche: How To Liberate Yourself from the Bed of Procrustes"
+  url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGthMVppZko4WjBWdlNiWXYtSnFlUkoxMklUT3RyWnJ0UVBRTnRrMDhTVUlsdU9zS0RoVTVWZjdwalVWb3pZb2dfWERLUjNWMDg1OXh6bnpzalFwSkJaaGE5UDJZY3lJa0lFSS00cXg5TFRMb1NXSVA4RTlLRXdBczlfdGxxaEVfUy1LWnNjc1ZrZw?oc=5"
+  source: "TED Talks"
+  date: "2020-07-11"
+  status: "published"
+  mentions:
+    - "name"
 - id: "dealroom-2026-fuse-energy-alumni-raise-2-1m-for-e-waste-bloomberg-termin"
   kind: "press"
   title: "Fuse Energy alumni raise $2.1M for e-waste 'Bloomberg terminal"
